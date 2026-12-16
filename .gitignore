@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# AWS credentials and secrets
+.aws/
+**/.aws/
+.env*
+!.env.example
+*credentials*
+*.pem
+*.key
+
+# Model artifacts
+*.joblib
+*.pkl
+*.pickle
+*.tar.gz
+model_metadata.json
+
+# SageMaker generated outputs
+batch-output/
+batch-input/
+output/
+*.out
+
+# Temporary AWS and model files
+sagemaker-logs/
+*.log
